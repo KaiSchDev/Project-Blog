@@ -12,6 +12,19 @@ body {
 
 /* seite1 */
 
+/* Highlights */
+
+.highlights_site1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.highlights_text
+
 
 
 /* Contact-formular */
@@ -355,3 +368,47 @@ body {
 }
 
 
+
+/* seite 4 */
+
+.rain-periods-section{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 88px;
+    text-align: center;
+}
+
+.rain-periods-section p {
+    font-size: 24px;
+    text-align: start;
+
+}
+
+.rain-periods-graph{
+    gap: 24px;
+}
+
+.rain-periods-graph img {
+    width: 640px;
+    height: auto;
+}
+
+.rain-periods-graph h2 {
+    font-size: 32px;
+    color: rgba(84, 55, 13, 1);
+}
+
+
+@media screen and (min-width: 1441px) {
+    .rain-periods-section {
+        padding: 0px max(120px, calc(50% - 720px));
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    .rain-periods-section {
+        padding: 0px max(120px, calc(50% - 720px));
+    }
+}
