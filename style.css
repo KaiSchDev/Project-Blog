@@ -756,3 +756,21 @@ body {
         padding: 0px max(120px, calc(50% - 720px));
     }
 }
+
+
+/*test*/
+
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+.slide img {
+  display: block;
+  width: 100%;
+}
