@@ -14,14 +14,14 @@ body {
 
 /* Hero-Animation */
 
-.hero-homepage{
+.hero-homepage {
     width: 1440px;
     height: auto;
     display: flex;
     justify-content: center;
 
     margin: 0 auto;
-    
+
 }
 
 
@@ -62,7 +62,7 @@ body {
     position: relative;
 
     background-color: black;
-    
+
     width: 1200px;
     height: 533px;
 
@@ -204,7 +204,7 @@ body {
 /* Antwort */
 .faq_site1 li p {
     font-size: 16px;
-    
+
     color: rgba(84, 55, 13, 1);
     margin: 0;
     padding: 0 8px;
@@ -472,7 +472,9 @@ body {
 }
 
 
-.why-visit, .reasons-why-visit, .experiences-copenhagen {
+.why-visit,
+.reasons-why-visit,
+.experiences-copenhagen {
     max-width: 1000px;
     margin: 0 auto 24px;
 
@@ -489,7 +491,9 @@ body {
     margin-bottom: 60px;
 }
 
-section.why-visit, section.reasons-why-visit, section.experiences-copenhagen {
+section.why-visit,
+section.reasons-why-visit,
+section.experiences-copenhagen {
     max-width: 1000px;
     margin: 0 auto 24px;
     font-family: "Palanquin", sans-serif;
@@ -509,7 +513,11 @@ section.experiences-copenhagen {
 }
 
 
-section.why-visit p, section.experiences-copenhagen p, section.reasons-why-visit h2, section.reasons-why-visit ul, section.reasons-why-visit li {
+section.why-visit p,
+section.experiences-copenhagen p,
+section.reasons-why-visit h2,
+section.reasons-why-visit ul,
+section.reasons-why-visit li {
     margin: 0;
     padding: 0;
     font-size: 24px;
@@ -545,24 +553,24 @@ section.reasons-why-visit li::before {
 
 
 
-.pro-tipps{
+.pro-tipps {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
 
     padding: 100px;
-    
+
 }
 
-.infobox{
+.infobox {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 1083px;
     position: relative;
 
-    
+
     background-color: rgba(78, 164, 135, 0.2);
     border-radius: 30px;
 
@@ -572,7 +580,7 @@ section.reasons-why-visit li::before {
 
 }
 
-.infobox-protipps{
+.infobox-protipps {
     position: absolute;
     display: flex;
     align-items: center;
@@ -592,7 +600,7 @@ section.reasons-why-visit li::before {
     transform: rotate(-13.67deg);
 }
 
-.infobox-protipps img{
+.infobox-protipps img {
     display: flex;
     transform: rotate(13.67deg);
 }
@@ -826,48 +834,48 @@ section.reasons-why-visit li::before {
 .why-visit,
 .reasons-why-visit,
 .experiences-copenhagen {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-  font-size: 24px;
-  line-height: 1.5;
-  color: #3D3D3D;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-size: 24px;
+    line-height: 1.5;
+    color: #3D3D3D;
 }
 
 
 
 .why-visit {
-  margin-top: 40px;
+    margin-top: 40px;
 }
 
 
 .why-visit p,
 .experiences-copenhagen p {
-  margin: 0 0 20px;
+    margin: 0 0 20px;
 }
 
 
 .reasons-why-visit {
-  margin-top: 20px;
+    margin-top: 20px;
 }
 
 
 .reasons-why-visit h2 {
-  font-size: 24px;
-  font-weight: 700;
-  margin: 0 0 10px;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px;
 }
 
 
 .reasons-why-visit ul {
-  margin: 0;
-  padding-left: 24px;
-  
+    margin: 0;
+    padding-left: 24px;
+
 }
 
 
 .reasons-why-visit li {
-  margin-bottom: 8px;
+    margin-bottom: 8px;
 }
 
 
@@ -876,7 +884,7 @@ section.reasons-why-visit li::before {
 
 
 .experiences-copenhagen {
-  margin-bottom: 40px;
+    margin-bottom: 40px;
 }
 
 
@@ -896,7 +904,7 @@ section.reasons-why-visit li::before {
     text-align: center;
 
     padding: 48px 120px;
-    
+
     margin: 0 auto;
 }
 
@@ -919,7 +927,7 @@ section.reasons-why-visit li::before {
     color: rgba(84, 55, 13, 1);
 }
 
-.graph-section{
+.graph-section {
     max-width: 1440px;
     display: flex;
     align-items: center;
@@ -928,22 +936,22 @@ section.reasons-why-visit li::before {
     gap: 88px;
 
     padding: 48px 120px;
-    
+
     margin: 0 auto;
 }
 
 
-.graph-section h2{
+.graph-section h2 {
     font-size: 32px;
     color: rgba(84, 55, 13, 1);
 }
 
-.graph-section  p {
+.graph-section p {
     font-size: 24px;
     color: rgba(61, 61, 61, 1);
 }
 
-.two-graphs{
+.two-graphs {
     max-width: 1440px;
     height: fit-content;
     display: flex;
@@ -951,17 +959,17 @@ section.reasons-why-visit li::before {
     gap: 80px;
 }
 
-.graph-box{
+.graph-box {
     width: 519px;
     height: auto;
     display: flex;
     align-items: center;
-    
+
     flex-direction: column;
     gap: 24px;
 }
 
-.graph-box p{
+.graph-box p {
     height: 174px;
 }
 
@@ -976,7 +984,7 @@ section.reasons-why-visit li::before {
 /*test*/
 
 
-.slider {
+/* .slider {
   width: 1200px;  
   display: flex;
   overflow-x: auto;
@@ -992,4 +1000,97 @@ section.reasons-why-visit li::before {
   height: 533px;
   border-top-right-radius: 100px;
   
+} */
+
+.slider {
+    width: 1200px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    flex: 0 0 100%;
+    position: relative;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 533px;
+    border-top-right-radius: 100px;
+}
+
+.radiobuttons {
+    position: absolute;
+    z-index: 1;
+    top: 461px;
+    left: 505px;
+    display: flex;
+    gap: 22px;
+}
+
+.radiobuttons input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 28px;
+    height: 28px;
+    margin: 0;
+
+    border: 2px solid white;
+    border-radius: 50%;
+
+    background-color: white;
+    cursor: pointer;
+}
+
+.radiobuttons input[type="radio"]:checked {
+    width: 40px;
+    height: 28px;
+    border-radius: 20px;
+
+    background-color: rgba(241, 201, 83, 1);
+    border-color: rgba(241, 201, 83, 1);
+}
+
+.text {
+    width: 881px;
+    position: absolute;
+    top: 54px;
+    left: 38px;
+    
+    text-align: left;
+    color: white;
+    background: rgba(255, 255, 255, 0.1) ;
+    padding: 16px 24px; 
+}
+
+.text h2 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.text p {
+    font-size: 28px;
+    margin: 0;
+}
+
+
+
+/* Steuerung der Slides mit Radio Buttons */
+.slider:has(#slide1:checked) .slides {
+    transform: translateX(0);
+}
+
+.slider:has(#slide2:checked) .slides {
+    transform: translateX(-100%);
+}
+
+.slider:has(#slide3:checked) .slides {
+    transform: translateX(-200%);
 }
