@@ -12,6 +12,20 @@ body {
 
 /* seite1 */
 
+/* Hero-Animation */
+
+.hero-homepage{
+    width: 1440px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+
+    margin: 0 auto;
+    
+}
+
+
+
 /* Highlights */
 
 .highlights_site1 {
@@ -48,7 +62,7 @@ body {
     position: relative;
 
     background-color: black;
-
+    
     width: 1200px;
     height: 533px;
 
@@ -963,6 +977,7 @@ section.reasons-why-visit li::before {
 
 
 .slider {
+  width: 1200px;  
   display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -974,4 +989,7 @@ section.reasons-why-visit li::before {
 .slide img {
   display: block;
   width: 100%;
+  height: 533px;
+  border-top-right-radius: 100px;
+  
 }
