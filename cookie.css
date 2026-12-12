@@ -2,5 +2,146 @@
     margin: 0px;
     box-sizing: border-box;
     
+
 }
 
+
+.cookie-headline {
+    font-size: 40px;
+    text-align: center;
+}
+
+
+.what-are-cookies h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+
+}
+
+.what-are-cookies p {
+    font-size: 20px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+
+.what-we-use h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.what-we-use p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.first-ul {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 12px;
+    text-align: center;
+}
+
+
+.Cookie-Purpose h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.Cookie-Purpose p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.second-ul {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 12px;
+    text-align: center;
+}
+
+
+.Retention-period h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.Retention-period p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.Managing-cookies h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.Managing-cookies p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.Changes-Cookie-Policy h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.Changes-Cookie-Policy p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.Contact-cookies h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.Contact-cookies p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
+
+
+.finish-cookies h2 {
+    font-size: 24px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+.finish-cookies p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-top: 16px;
+    text-align: center;
+}
