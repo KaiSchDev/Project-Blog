@@ -116,14 +116,20 @@ body {
 
 .faq_site1 {
     width: 1200px;
-    margin: 30px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    margin: 0 auto;
+    padding: 80px 0;
 }
 
 .faq_site1 h2 {
-    margin-bottom: 20px;
+    align-self: center;
     font-size: 52px;
     color: rgba(78, 164, 135, 1);
-    text-align: center;
 }
 
 .faq_site1 h2 img {
@@ -138,9 +144,9 @@ body {
 
 .faq_site1 li {
     position: relative;
-    margin-bottom: 16px;
+    margin-bottom: 32px;
     background: rgba(241, 201, 83, 1);
-    border-radius: 7px;
+    border-radius: 12px;
     overflow: hidden;
 }
 
@@ -170,12 +176,12 @@ body {
 /* Pfeil rechts */
 .faq_site1 li i {
     position: absolute;
-    right: 12px;
-    top: 12px;
-    width: 7px;
-    height: 7px;
-    border-right: 1.5px solid rgba(84, 55, 13, 1);
-    border-bottom: 1.5px solid rgba(84, 55, 13, 1);
+    right: 30px;
+    top: 20px;
+    width: 14px;
+    height: 14px;
+    border-right: 2px solid rgba(84, 55, 13, 1);
+    border-bottom: 2px solid rgba(84, 55, 13, 1);
     transform: rotate(45deg);
     transition: transform 0.3s ease;
     pointer-events: none;
@@ -184,8 +190,8 @@ body {
 /* Antwort */
 .faq_site1 li p {
     font-size: 16px;
-    line-height: 1.6;
-    color: #493719;
+    
+    color: rgba(84, 55, 13, 1);
     margin: 0;
     padding: 0 8px;
     max-height: 0;
