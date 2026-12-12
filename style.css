@@ -232,7 +232,7 @@ body {
     margin: 0 0 20px;
     font-family: "Arima", Georgia, serif;
 
-    font-size: 38px;
+    font-size: 52px;
     font-weight: 700;
     line-height: 1.1;
     color: #4EA487;
@@ -248,7 +248,7 @@ body {
 .contact-intro {
     margin: 0 0 48px;
     text-align: center;
-    font-size: 16px;
+    font-size: 24px;
     line-height: 1.15;
     color: #54370D;
 }
@@ -281,7 +281,7 @@ body {
 
 .contact-field label {
     margin-bottom: 4px;
-    font-size: 16px;
+    font-size: 24px;
     line-height: 1.3;
     color: #54370D;
 }
@@ -321,7 +321,7 @@ body {
     align-items: center;
     gap: 12px;
     margin-top: 14px;
-    font-size: 11px;
+    font-size: 15px;
     color: #54370D;
 }
 
@@ -364,7 +364,7 @@ body {
     background: transparent;
     font-family: "Arima", Georgia, serif;
 
-    font-size: 18px;
+    font-size: 24px;
     font-weight: 700;
     color: #6b6b6b;
     cursor: pointer;
@@ -764,6 +764,9 @@ body {
     height: 100%;
     object-fit: cover;
 }
+
+
+
 
 
 
