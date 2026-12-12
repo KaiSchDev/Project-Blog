@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+
+/* spaß bild*/
+
+.contact-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.contact-overlay:target {
+  display: flex;
+}
+
+.contact-overlay img {
+  max-width: 90%;
+  max-height: 90vh;
+}

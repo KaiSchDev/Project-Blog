@@ -38,9 +38,11 @@ footer {
 
 .footer-links {
   display: flex;
+  align-items: center; /* alle Links auf einer Linie */
   gap: 48px;
   flex-wrap: wrap;
 }
+
 
 .footer-links a {
   color: white;

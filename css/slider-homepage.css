@@ -1,0 +1,134 @@
+/* slider highlights */
+
+.highlights_site1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+    gap: 24px;
+}
+
+.highlights_text {
+    max-width: 979px;
+    gap: 8px;
+}
+
+.highlights_text h2 {
+    align-self: center;
+    font-size: 52px;
+    color: rgba(78, 164, 135, 1);
+}
+
+.highlights_text p {
+    font-size: 24px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.highlights_text img {
+    width: 36px;
+}
+
+.slider {
+    width: 1200px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    flex: 0 0 100%;
+    position: relative;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 533px;
+    border-top-right-radius: 100px;
+}
+
+.radiobuttons {
+    position: absolute;
+    z-index: 1;
+    top: 461px;
+    left: 505px;
+    display: flex;
+    gap: 22px;
+}
+
+.radiobuttons input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 28px;
+    height: 28px;
+    margin: 0;
+
+    border: 2px solid white;
+    border-radius: 50%;
+
+    background-color: white;
+    cursor: pointer;
+}
+
+.radiobuttons input[type="radio"]:checked {
+    width: 40px;
+    height: 28px;
+    border-radius: 20px;
+
+    background-color: rgba(241, 201, 83, 1);
+    border-color: rgba(241, 201, 83, 1);
+}
+
+.text {
+    width: 881px;
+    position: absolute;
+    top: 54px;
+    left: 38px;
+    
+    text-align: left;
+    color: white;
+    background: rgba(255, 255, 255, 0.1) ;
+    padding: 16px 24px; 
+}
+
+.text h2 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.text p {
+    font-size: 28px;
+    margin: 0;
+}
+
+
+
+/* Steuerung der Slides mit Radio Buttons */
+.slider:has(#slide1:checked) .slides {
+    transform: translateX(0);
+}
+
+.slider:has(#slide2:checked) .slides {
+    transform: translateX(-100%);
+}
+
+.slider:has(#slide3:checked) .slides {
+    transform: translateX(-200%);
+}
+
+.element_two {
+    background-color: brown;
+}
+
+.element_three {
+    background-color: goldenrod;
+}

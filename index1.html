@@ -8,12 +8,16 @@
 
   <link rel="icon" href="assets/img/Logo-site.png">
 
-  <link rel="stylesheet" href="Style-footer-header.css">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="FAQ.css">
-  <link rel="stylesheet" href="Conact.css">
-  <link rel="stylesheet" href="share-bottom.css">
-  <link rel="stylesheet" href="protips.css">
+  <link rel="stylesheet" href="css/Conact.css">
+  <link rel="stylesheet" href="css/cookie.css">
+  <link rel="stylesheet" href="css/FAQ.css">
+  <link rel="stylesheet" href="css/Fonts.css">
+  <link rel="stylesheet" href="css/hero-animation-homepage.css">
+  <link rel="stylesheet" href="css/imprint.css">
+  <link rel="stylesheet" href="css/slider-homepage.css">
+  <link rel="stylesheet" href="css/Style-footer-header.css">
+  <link rel="stylesheet" href="css/style.css">
+
 
 </head>
 
@@ -160,6 +164,12 @@
       </ul>
     </section>
 
+    <div class="contact-overlay" id="thankyou">
+      <a href="#contact" class="contact-overlay-close">
+        <img src="assets/img/spaß-picture-contact.png" alt="Danke für deine Nachricht" />
+      </a>
+    </div>
+
 
     <section class="contact" id="contact">
 
@@ -175,7 +185,7 @@
       </p>
 
 
-      <form class="contact-form" action="#" method="post">
+      <form class="contact-form" action="#thankyou" method="get">
         <div class="contact-row">
           <div class="contact-field">
             <label for="name">What’s your name?</label>
@@ -213,7 +223,7 @@
 
   <footer>
     <div class="footer-links">
-      <span>&copy; Travel Blog 2026</span>
+      <a class="Travel-Blog" href="index1.html">&copy; Travel Blog 2026</a>
       <a href="imprint.html">Imprint</a>
       <a href="Cookie.html">Cookie Preferences</a>
     </div>
