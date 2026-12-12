@@ -12,6 +12,20 @@ body {
 
 /* seite1 */
 
+/* Hero-Animation */
+
+.hero-homepage{
+    width: 1440px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+
+    margin: 0 auto;
+    
+}
+
+
+
 /* Highlights */
 
 .highlights_site1 {
