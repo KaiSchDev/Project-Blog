@@ -1,0 +1,54 @@
+.share-with-friends {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    width: 100%;
+    max-width: 493px;
+    margin: 48px auto;
+    padding: 40px;
+}
+
+
+.share-with-friends p {
+    margin: 0;
+    font-family: "Arima", serif;
+    font-size: 24px;
+    line-height: 1.2;
+    text-align: center;
+    color: #54370D;
+}
+
+
+.share-arrow {
+    position: absolute;
+    top: 90px;
+    left: 20px;
+    width: 106px;
+}
+
+
+.share-button {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+    padding: 10px 28px;
+    border: none;
+    border-radius: 999px;
+    background: #4EA487;
+    color: #F1C953;
+    font-family: inherit;
+    font-family: "Arima", serif;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+.share-button img {
+    width: 24px;
+    height: 24px;
+}
+
