@@ -62,7 +62,7 @@ body {
     position: relative;
 
     background-color: black;
-
+    
     width: 1200px;
     height: 533px;
 
@@ -883,6 +883,7 @@ body {
 
 
 .slider {
+  width: 1200px;  
   display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
@@ -894,4 +895,7 @@ body {
 .slide img {
   display: block;
   width: 100%;
+  height: 533px;
+  border-top-right-radius: 100px;
+  
 }
