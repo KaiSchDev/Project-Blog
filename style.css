@@ -458,39 +458,76 @@ body {
 }
 
 
-.reason-list {
+.why-visit, .reasons-why-visit, .experiences-copenhagen {
     max-width: 1000px;
-
-    margin: 90px auto 60px;
+    margin: 0 auto 24px;
 
     font-family: "Palanquin", sans-serif;
     font-size: 24px;
-    line-height: 120%;
+    line-height: 1.2;
+}
+
+.why-visit {
+    margin-top: 90px;
+}
+
+.experiences-copenhagen {
+    margin-bottom: 60px;
+}
+
+section.why-visit, section.reasons-why-visit, section.experiences-copenhagen {
+    max-width: 1000px;
+    margin: 0 auto 24px;
+    font-family: "Palanquin", sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
 }
 
 
-.reason-list h2 {
-    display: flex;
-    justify-content: center;
 
-    margin-top: 0;
-    padding: 0 20px 20px;
+section.why-visit {
+    margin-top: 90px;
+}
+
+
+section.experiences-copenhagen {
+    margin-bottom: 60px;
+}
+
+
+section.why-visit p, section.experiences-copenhagen p, section.reasons-why-visit h2, section.reasons-why-visit ul, section.reasons-why-visit li {
+    margin: 0;
+    padding: 0;
     font-size: 24px;
     font-weight: 400;
-
+    line-height: 1.2;
 }
 
 
-.reason-list ol {
-    margin: 0;
+section.reasons-why-visit h2 {
+    margin-bottom: 24px;
+}
+
+
+section.reasons-why-visit ul {
+    list-style: none;
     padding-left: 24px;
 }
 
 
+section.reasons-why-visit li {
+    position: relative;
+}
+
+
+section.reasons-why-visit li::before {
+    content: "•";
+    position: absolute;
+    left: -24px;
+}
 
 
 
-/* Platz für protipps*/
 
 
 
@@ -751,7 +788,7 @@ body {
 .discription p {
     margin: 0;
     font-size: 20px;
-    line-height: 1.6;
+    line-height: 1.5;
     color: #444;
 }
 
@@ -769,6 +806,63 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+
+.why-visit,
+.reasons-why-visit,
+.experiences-copenhagen {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #3D3D3D;
+}
+
+
+
+.why-visit {
+  margin-top: 40px;
+}
+
+
+.why-visit p,
+.experiences-copenhagen p {
+  margin: 0 0 20px;
+}
+
+
+.reasons-why-visit {
+  margin-top: 20px;
+}
+
+
+.reasons-why-visit h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+
+.reasons-why-visit ul {
+  margin: 0;
+  padding-left: 24px;
+  
+}
+
+
+.reasons-why-visit li {
+  margin-bottom: 8px;
+}
+
+
+
+
+
+
+.experiences-copenhagen {
+  margin-bottom: 40px;
 }
 
 
