@@ -773,18 +773,22 @@ body {
 /* seite 4 */
 
 .rain-periods-section {
+    max-width: 1440px;
     display: flex;
     align-items: center;
     flex-direction: column;
     justify-content: center;
     gap: 88px;
     text-align: center;
+
+    padding: 48px 120px;
+    
+    margin: 0 auto;
 }
 
 .rain-periods-section p {
     font-size: 24px;
     text-align: start;
-
 }
 
 .rain-periods-graph {
@@ -801,18 +805,58 @@ body {
     color: rgba(84, 55, 13, 1);
 }
 
+.graph-section{
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 88px;
 
-@media screen and (min-width: 1441px) {
-    .rain-periods-section {
-        padding: 0px max(120px, calc(50% - 720px));
-    }
+    padding: 48px 120px;
+    
+    margin: 0 auto;
 }
 
-@media screen and (max-width: 1440px) {
-    .rain-periods-section {
-        padding: 0px max(120px, calc(50% - 720px));
-    }
+
+.graph-section h2{
+    font-size: 32px;
+    color: rgba(84, 55, 13, 1);
 }
+
+.graph-section  p {
+    font-size: 24px;
+    color: rgba(61, 61, 61, 1);
+}
+
+.two-graphs{
+    max-width: 1440px;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+
+.graph-box{
+    width: 519px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    
+    flex-direction: column;
+    gap: 24px;
+}
+
+.graph-box p{
+    height: 174px;
+}
+
+.graph-box img {
+    width: 519px;
+    height: auto;
+    border-radius: 53px;
+}
+
 
 
 /*test*/
