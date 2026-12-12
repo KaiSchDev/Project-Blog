@@ -40,14 +40,16 @@
     text-align: center;
 }
 
-
-.first-ul {
+.first-ul,
+.second-ul {
     font-size: 20px;
     line-height: 1.2;
     margin-top: 12px;
-    text-align: center;
+    text-align: left;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
 }
-
 
 .Cookie-Purpose h2 {
     font-size: 24px;
@@ -60,14 +62,6 @@
     font-size: 20px;
     line-height: 1.2;
     margin-top: 16px;
-    text-align: center;
-}
-
-
-.second-ul {
-    font-size: 20px;
-    line-height: 1.2;
-    margin-top: 12px;
     text-align: center;
 }
 

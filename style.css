@@ -471,6 +471,25 @@ body {
     line-height: 1.2;
 }
 
+.reason-list {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.reason-list h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 50px;
+}
+
+.reason-list ol {
+    width: fit-content;
+    margin: 16px auto 0;
+    text-align: left;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
 
 .why-visit,
 .reasons-why-visit,
