@@ -1,6 +1,6 @@
 .hero-homepage {
     width: 100%;
-    
+
     display: flex;
     justify-content: center;
 
@@ -8,6 +8,49 @@
 
 }
 
-.hero-homepage img{
+.hero-homepage img {
     width: 100%;
+}
+
+
+/* test */
+
+.hero {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 533px;
+    margin: 0 auto;
+    background-color: rgba(241, 201, 83, 1);
+
+    position: relative;
+}
+
+.hero-text {
+    width: 345px;
+    height: 227px;
+    display: block;
+    align-items: center;
+    flex-direction: column;
+    gap: 32px;
+    color: rgba(84, 55, 13, 1);
+
+
+    position: absolute;
+    top: 143px;
+    left: 104px;
+}
+
+.hero-text h2 {
+    font-size: 60px;
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 700;
+}
+
+.hero-text p {
+    font-size: 28px;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
 }
