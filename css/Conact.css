@@ -197,3 +197,15 @@
         gap: 32px;
     }
 }
+
+/* Responive */
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    
+    .contact {
+            padding: 80px 20px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {}

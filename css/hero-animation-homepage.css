@@ -78,3 +78,17 @@
     height: 515px;
     z-index: 2;
 }
+
+/* Responsive */
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+
+    .hero-image img {
+        object-fit: cover;
+        object-position: -50px;
+        display: block;
+    }
+
+}
+
+@media screen and (max-width: 767px) {}
