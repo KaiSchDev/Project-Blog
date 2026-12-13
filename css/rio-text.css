@@ -6,80 +6,41 @@
 .experiences-Rio {
     max-width: 1200px;
     margin: 0 auto 24px;
-
+    padding: 0 20px;
     font-family: "Palanquin", sans-serif;
     font-size: 24px;
-    line-height: 1.2;
-}
-
-.why-visit {
-    margin-top: 90px;
-}
-
-.experiences-Rio {
-    margin-bottom: 60px;
-}
-
-section.why-visit,
-section.reasons-why-visit,
-section.experiences-Rio {
-    max-width: 1200px;
-    margin: 0 auto 24px;
-    font-family: "Palanquin", sans-serif;
-    font-size: 24px;
-    line-height: 1.2;
-}
-
-
-
-section.why-visit {
-    margin-top: 90px;
-}
-
-
-section.experiences-Rio {
-    margin-bottom: 60px;
-}
-
-
-section.why-visit p,
-section.experiences-Rio p,
-section.reasons-why-visit h2,
-section.reasons-why-visit ul,
-section.reasons-why-visit li {
-    margin: 0;
-    padding: 0;
-    font-size: 24px;
-    font-family: 'Palanquin';
-    font-style: normal;
     font-weight: 400;
     line-height: 1.2;
+    color: #3D3D3D;
 }
 
+.why-visit { margin-top: 90px; }
+.experiences-Rio { margin-bottom: 60px; }
 
-section.reasons-why-visit h2 {
-    margin-bottom: 24px;
+.why-visit p,
+.experiences-Rio p,
+.reasons-why-visit h2,
+.reasons-why-visit ul,
+.reasons-why-visit li {
+    margin: 0;
+    padding: 0;
+    font: inherit;
 }
 
+.reasons-why-visit h2 { margin-bottom: 24px; }
 
-section.reasons-why-visit ul {
+.reasons-why-visit ul {
     list-style: none;
     padding-left: 24px;
 }
 
+.reasons-why-visit li { position: relative; }
 
-section.reasons-why-visit li {
-    position: relative;
-}
-
-
-section.reasons-why-visit li::before {
+.reasons-why-visit li::before {
     content: "•";
     position: absolute;
     left: -24px;
 }
-
-
 
 .discription {
     box-sizing: border-box;
@@ -87,7 +48,6 @@ section.reasons-why-visit li::before {
     margin: 0 auto;
     padding: 48px 120px;
     font-family: 'Palanquin';
-    font-style: normal;
     font-weight: 400;
 }
 
@@ -100,55 +60,50 @@ section.reasons-why-visit li::before {
 
 
 
-
-.why-visit,
-.reasons-why-visit,
-.experiences-Rio {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-    font-size: 24px;
-    line-height: 1.5;
-    color: #3D3D3D;
-}
+/*responsive*/
 
 
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    .discription { padding: 32px 40px; }
+    .discription p { font-size: 20px; }
 
-.why-visit {
-    margin-top: 40px;
-}
+    .why-visit,
+    .reasons-why-visit,
+    .experiences-Rio {
+        padding: 0 40px;
+        font-size: 20px;
+    }
 
-
-.why-visit p,
-.experiences-Rio p {
-    margin: 0 0 20px;
-}
-
-
-.reasons-why-visit {
-    margin-top: 20px;
-}
-
-
-.reasons-why-visit h2 {
-    font-size: 24px;
-    font-weight: 700;
-    margin: 0 0 10px;
-}
-
-
-.reasons-why-visit ul {
-    margin: 0;
-    padding-left: 24px;
+    .why-visit { margin-top: 60px; }
+    .experiences-Rio { margin-bottom: 40px; }
 
 }
 
 
-.reasons-why-visit li {
-    margin-bottom: 8px;
-}
 
 
-.experiences-Rio {
-    margin-bottom: 40px;
+
+@media screen and (max-width: 767px) {
+    .discription { padding: 24px 16px; }
+
+    .discription p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .why-visit,
+    .reasons-why-visit,
+    .experiences-Rio {
+        padding: 0 16px;
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .why-visit { margin-top: 32px; }
+    .experiences-Rio { margin-bottom: 32px; }
+
+    .reasons-why-visit h2 { margin-bottom: 12px; }
+    .reasons-why-visit ul { padding-left: 20px; }
+    .reasons-why-visit li::before { left: -20px; }  /* passt zu padding-left */
 }
+

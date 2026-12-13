@@ -1,14 +1,37 @@
 .video-location {
-    width: 931px;
-    height: 520px;
+    width: 100%;
+    max-width: 931px;                /* am Desktop weiterhin 931px */
+    aspect-ratio: 931 / 520;         /* Höhe ergibt sich automatisch */
     margin: 0 auto 80px;
     border-radius: 53px;
     overflow: hidden;
 }
 
-
 .video-location video {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+
+
+/* responsive*/ 
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    .video-location {
+        width: calc(100% - 80px);    /* 40px Rand links + rechts */
+        margin-bottom: 60px;
+        border-radius: 40px;
+    }
+}
+
+
+
+
+@media screen and (max-width: 767px) {
+    .video-location {
+        width: calc(100% - 32px);    /* 16px Rand links + rechts */
+        margin-bottom: 40px;
+        border-radius: 20px;
+    }
 }

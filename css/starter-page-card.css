@@ -133,3 +133,91 @@
     font-style: normal;
     font-weight: 400;
 }
+
+
+/* responsive */ 
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    .begining-site {
+        padding: 48px 40px 0;        /* weniger Rand links/rechts */
+        grid-template-columns: 1fr 220px;  /* Karte schmaler */
+        column-gap: 32px;            /* weniger Abstand zur Karte */
+    }
+
+    .begining-site h2 {
+        font-size: 28px;
+    }
+
+    .begining-site h1 {
+        font-size: 48px;
+    }
+
+    .begining-site > p {
+        font-size: 20px;
+    }
+
+    .info-icons {
+        gap: 20px;                   /* Icons dürfen umbrechen */
+    }
+
+    .card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+    .begining-site {
+        padding: 24px 16px 0;
+        grid-template-columns: 1fr;  /* nur 1 Spalte */
+        grid-template-rows: none;    /* Zeilen-Definition vom Desktop aufheben */
+        column-gap: 0;
+    }
+
+    .begining-site h2 {
+        font-size: 18px;
+    }
+
+    .begining-site h1 {
+        font-size: 32px;
+    }
+
+    .begining-site > p {
+        font-size: 16px;
+        margin-top: 12px;
+    }
+
+    .info-icons {
+        gap: 12px 20px;              /* 12px zwischen Zeilen, 20px zwischen Icons */
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+    .card {
+        grid-column: 1;              /* zurück in die einzige Spalte */
+        grid-row: auto;              /* nicht mehr über 4 Zeilen gestreckt */
+        margin-top: 24px;
+    }
+
+    .card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    .card p:last-child {
+        font-size: 14px;
+    }
+}
