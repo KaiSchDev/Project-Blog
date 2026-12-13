@@ -1,9 +1,13 @@
 .hero-homepage {
-    width: 1440px;
-    height: auto;
+    width: 100%;
+    
     display: flex;
     justify-content: center;
 
     margin: 0 auto;
 
+}
+
+.hero-homepage img{
+    width: 100%;
 }

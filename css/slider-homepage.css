@@ -20,12 +20,20 @@
     align-self: center;
     font-size: 52px;
     color: rgba(78, 164, 135, 1);
+
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 700;
 }
 
 .highlights_text p {
     font-size: 24px;
     line-height: 1.2;
     text-align: center;
+
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 500;
 }
 
 .highlights_text img {
@@ -90,24 +98,32 @@
 
 .text {
     width: 881px;
+    
     position: absolute;
     top: 54px;
     left: 38px;
-    
+
     text-align: left;
     color: white;
-    background: rgba(255, 255, 255, 0.1) ;
-    padding: 16px 24px; 
+    background: rgba(255, 255, 255, 0.1);
+    padding: 16px 24px;
 }
 
 .text h2 {
     font-size: 48px;
     margin: 0;
+    line-height: 1;
+    font-family: 'Palanquin Dark';  
+    font-weight: 600;
 }
 
 .text p {
     font-size: 28px;
     margin: 0;
+    line-height: 1;
+    font-family: 'Palanquin'; 
+    font-weight: 400;
+
 }
 
 

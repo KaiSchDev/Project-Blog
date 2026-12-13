@@ -4,7 +4,7 @@
     max-width: 776px;
     margin: 0 auto;
     padding: 80px 0;
-    font-family: "Mada", Arial, sans-serif;
+
 
     color: #4EA487;
 }
@@ -16,7 +16,9 @@
     align-items: center;
     gap: 12px;
     margin: 0 0 20px;
-    font-family: "Arima", Georgia, serif;
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 700;
 
     font-size: 52px;
     font-weight: 700;
@@ -36,6 +38,11 @@
     text-align: center;
     font-size: 24px;
     line-height: 1.15;
+
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 500;
+
     color: #54370D;
 }
 
@@ -69,6 +76,11 @@
     margin-bottom: 4px;
     font-size: 24px;
     line-height: 1.3;
+
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 500;
+
     color: #54370D;
 }
 
@@ -82,7 +94,9 @@
     border-bottom: 1px solid #54370D;
     border-radius: 0;
     background: transparent;
-    font-family: inherit;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
     font-size: 16px;
     color: #54370D;
 }
@@ -108,6 +122,11 @@
     gap: 12px;
     margin-top: 14px;
     font-size: 15px;
+
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
+
     color: #54370D;
 }
 
@@ -148,10 +167,13 @@
     border: 1px solid #6b6b6b;
     border-radius: 999px;
     background: transparent;
-    font-family: "Arima", Georgia, serif;
 
     font-size: 24px;
+
+    font-family: 'Arima';
+    font-style: normal;
     font-weight: 700;
+
     color: #6b6b6b;
     cursor: pointer;
 }

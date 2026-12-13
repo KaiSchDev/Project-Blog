@@ -7,6 +7,9 @@
     text-align: center;
     font-size: 28px;
     margin-top: 50px;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 .reason-list ol {
@@ -15,6 +18,9 @@
     text-align: left;
     font-size: 24px;
     line-height: 1.4;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 
@@ -26,9 +32,11 @@
     height: 232px;
 
     padding: 20px;
-    font-family: "Palanquin", sans-serif;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
     font-size: 24px;
     line-height: 120%;
-    font-weight: 400;
+
     margin: 20px auto;
 }

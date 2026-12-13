@@ -13,7 +13,9 @@
 
 .share-with-friends p {
     margin: 0;
-    font-family: "Arima", serif;
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 500;
     font-size: 24px;
     line-height: 1.2;
     text-align: center;
@@ -39,9 +41,10 @@
     border-radius: 999px;
     background: #4EA487;
     color: #F1C953;
-    font-family: inherit;
-    font-family: "Arima", serif;
+
     font-size: 24px;
+    font-family: 'Arima';
+    font-style: normal;
     font-weight: 700;
     cursor: pointer;
 }
@@ -51,4 +54,3 @@
     width: 24px;
     height: 24px;
 }
-

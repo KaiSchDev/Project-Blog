@@ -22,7 +22,26 @@
     padding: 26px 16px 24px 16px;
 
     font-size: 24px;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+}
 
+.infobox a {
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 700;
+    text-decoration: none;
+
+}
+
+.infobox a:link {
+    color: rgba(78, 164, 135, 1);
+}
+
+.infobox a:visited {
+    color: rgba(78, 164, 135, 1);
 }
 
 .infobox-protipps {
@@ -35,6 +54,9 @@
 
 
     font-size: 28px;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 700;
     color: rgba(241, 201, 83, 1);
     background-color: rgba(78, 164, 135, 1);
     border-radius: 10px;

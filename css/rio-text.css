@@ -50,6 +50,8 @@ section.reasons-why-visit li {
     margin: 0;
     padding: 0;
     font-size: 24px;
+    font-family: 'Palanquin';
+    font-style: normal;
     font-weight: 400;
     line-height: 1.2;
 }
@@ -84,7 +86,9 @@ section.reasons-why-visit li::before {
     max-width: 1440px;
     margin: 0 auto;
     padding: 48px 120px;
-    font-family: "Palanquin", sans-serif;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 .discription p {

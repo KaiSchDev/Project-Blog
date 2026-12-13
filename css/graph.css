@@ -15,7 +15,10 @@
 .rain-periods-section p {
     font-size: 24px;
     text-align: start;
-    line-height: 1.5;
+    line-height: 120%;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 
 }
 
@@ -31,6 +34,9 @@
 .rain-periods-graph h2 {
     font-size: 32px;
     color: rgba(84, 55, 13, 1);
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 600;
 }
 
 .graph-section {
@@ -50,12 +56,18 @@
 .graph-section h2 {
     font-size: 32px;
     color: rgba(84, 55, 13, 1);
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 600;
 }
 
 .graph-section p {
     font-size: 24px;
     color: rgba(61, 61, 61, 1);
-    line-height: 1.5;
+    line-height: 120%;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 .two-graphs {
@@ -71,17 +83,21 @@
     height: auto;
     display: flex;
     align-items: center;
-
+    justify-content: space-between;
     flex-direction: column;
     gap: 24px;
 }
 
-
+.graph-box-text h2{
+    text-align: center;
+    padding-bottom: 24px;
+}
 
 .graph-box img {
     width: 519px;
     height: auto;
     border-radius: 53px;
+    
 }
 
 
@@ -95,12 +111,14 @@
     max-width: 1440px;
     margin: 0 auto;
     padding: 48px 120px;
-    font-family: "Palanquin", sans-serif;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 .discription p {
     margin: 0;
     font-size: 24px;
-    line-height: 1.5;
-    color: #444;
+    line-height: 120%;
+    color: rgba(61, 61, 61, 1);
 }

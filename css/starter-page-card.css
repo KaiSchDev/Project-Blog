@@ -15,6 +15,8 @@
 .begining-site h2 {
     margin: 0;
     font-size: 40px;
+    font-family: 'Palanquin';
+    font-style: normal;
     font-weight: 600;
     line-height: 1.2;
     color: #4fa387;
@@ -23,7 +25,9 @@
 
 .begining-site h1 {
     margin: 0;
-    font-family: "Arima", serif;
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 700;
     font-size: 64px;
     line-height: 1.2;
     color: #f2c955;
@@ -34,6 +38,9 @@
     margin: 16px 0 0;
     font-size: 24px;
     line-height: 1.3;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 
@@ -53,6 +60,9 @@
     align-items: center;
     gap: 6px;
     margin: 0;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
 
 
@@ -98,15 +108,28 @@
     object-fit: cover;
 }
 
+.card strong {
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 700;
+}
 
 .card p {
     margin: 12px 0 0;
     font-size: 18px;
     line-height: 1.2;
+    font-family: 'Arima';
+    font-style: normal;
+    font-weight: 400;
+
 }
 
 
 .card p:last-child {
     font-size: 14px;
     text-align: left;
+
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
 }
