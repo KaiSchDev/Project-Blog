@@ -64,7 +64,7 @@
     z-index: 5;
 }
 
-.hero-vector img{
+.hero-vector img {
     position: absolute;
     width: 647px;
     z-index: 3;
@@ -77,6 +77,10 @@
     width: 100%;
     height: 515px;
     z-index: 2;
+
+    object-fit: cover;
+    
+    display: block;
 }
 
 /* Responsive */
@@ -85,7 +89,7 @@
 
     .hero-image img {
         object-fit: cover;
-        object-position: -50px;
+        object-position: 120px;
         display: block;
     }
 
