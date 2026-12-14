@@ -187,18 +187,8 @@
 
 
 
-@media (max-width: 600px) {
-    .contact {
-        padding: 48px 20px;
-    }
 
-    .contact-row {
-        flex-direction: column;
-        gap: 32px;
-    }
-}
-
-/* Responive */
+/* Responsive */
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
     
@@ -208,4 +198,23 @@
 
 }
 
-@media screen and (max-width: 767px) {}
+@media screen and (max-width: 767px) {
+
+    .contact {
+        padding: 80px 16px ;
+    }
+
+    .contact-row {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .contact-title {
+        margin-bottom: 32px;
+    }
+
+    .contact-intro {
+        display: none;
+    }
+
+}
