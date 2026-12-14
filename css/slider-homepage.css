@@ -246,9 +246,14 @@
 
 }
 
-@media screen and (max-width: 375px) {
+@media screen and (max-width: 374px) {
 
     .slider {
         width: 300px;
+    }
+
+    .radiobuttons {
+        top: 476px;
+        left: 80px;
     }
 }
