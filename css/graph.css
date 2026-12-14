@@ -148,6 +148,7 @@
 
     .discription p {
         font-size: 16px;
+        color: rgba(84, 55, 13, 1);
     }
 
     .rain-periods-section {
@@ -166,13 +167,11 @@
     .rain-periods-graph h2 {
         font-size: 20px;
         color: rgba(84, 55, 13, 1);
-        font-family: 'Arima';
-        font-style: normal;
-        font-weight: 600;
     }
 
     .rain-periods-section p {
         font-size: 16px;
+        color: rgba(84, 55, 13, 1);
     }
 
     .graph-section {
@@ -191,6 +190,7 @@
     .graph-box-text h2 {
         font-size: 20px;
         padding-bottom: 16px;
+        color: rgba(84, 55, 13, 1);
     }
 
     .graph-box img {
@@ -199,5 +199,6 @@
 
     .graph-section p {
         font-size: 16px;
+        color: rgba(84, 55, 13, 1);
     }
 }

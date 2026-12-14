@@ -49,3 +49,20 @@
 }
 
 
+/* Respnosive */
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+
+
+
+}
+
+
+@media screen and (max-width: 767px) {
+
+    .slider-beaches h2 {
+        font-size: 20px;
+        padding: 40px 16px 16px ; 
+    }
+
+}

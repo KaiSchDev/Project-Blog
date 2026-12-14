@@ -207,7 +207,7 @@
         gap: 32px
     }
 
-    .highlights_text p{
+    .highlights_text p {
         display: none;
     }
 
@@ -229,7 +229,7 @@
     .text {
         width: 307px;
         height: auto;
-        
+
         top: 93px;
         left: 14px;
 
@@ -244,4 +244,11 @@
     }
 
 
+}
+
+@media screen and (max-width: 375px) {
+
+    .slider {
+        width: 300px;
+    }
 }

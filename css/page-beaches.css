@@ -54,3 +54,53 @@
 
     margin: 20px auto;
 }
+
+
+/* Respnosive */
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+
+
+
+    .experiences {
+        height: auto;
+    }
+
+}
+
+
+@media screen and (max-width: 767px) {
+
+    .slider-discription {
+        font-size: 16px;
+        padding: 40px 16px ;
+        color: rgba(84, 55, 13, 1);
+    }
+
+    .reason-list {
+        width: 100%;
+        padding: 0 16px 32px;
+        color: rgba(84, 55, 13, 1);
+    }
+
+    .reason-list h2 {
+        font-size: 20px;
+        margin: 0 ;
+        color: rgba(84, 55, 13, 1);
+    }
+
+    .reason-list ol {
+        font-size: 16px;
+        color: rgba(84, 55, 13, 1);
+
+    }
+
+     .experiences {
+        height: auto;
+        font-size: 16px;
+        padding: 8px 16px 0 ;
+        margin: 0;
+        color: rgba(84, 55, 13, 1);
+    }
+
+}
