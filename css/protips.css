@@ -71,3 +71,30 @@
     display: flex;
     transform: rotate(13.67deg);
 }
+
+
+/* Responsive */
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {}
+
+
+@media screen and (max-width: 767px) {
+
+    .pro-tipps {
+        padding: 64px 16px 24px;
+    }
+
+    .infobox {
+        width: 100%;
+        height: auto;
+        padding: 24px 16px 24px;
+
+        font-size: 16px;
+    }
+
+    .infobox-protipps {
+        top: -60px;
+        left: -2.7px;
+    }
+
+}
