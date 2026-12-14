@@ -96,6 +96,7 @@ footer {
         padding: 24px 16px;
         align-items: flex-end;
         gap: 16px;
+        margin-bottom: 88px;
     }
 
     .footer-links {
