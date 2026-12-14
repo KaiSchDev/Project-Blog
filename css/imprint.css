@@ -162,3 +162,64 @@
     text-align: center;
     margin-bottom: 14px;
 }
+
+
+
+/* responsive */
+
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+
+    .headline,.Website-operator, .Contact-imprint, .Responsible-for-the-content, .Project-Information, .Liability-for-content, .Liability-for-external-links,
+    .copyright {
+        padding: 0 40px;
+    }
+
+    .headline h1 {
+        font-size: 48px;
+    }
+
+    .headline h2 {
+        font-size: 26px;
+    }
+}
+
+
+
+@media screen and (max-width: 767px) {
+    .headline, .Website-operator, .Contact-imprint, .Responsible-for-the-content, .Project-Information, .Liability-for-content, .Liability-for-external-links,
+    .copyright {
+        padding: 0 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .headline h1 {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .headline h2 {
+        margin-top: 16px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .Website-operator h3, .Contact-imprint h3, .Responsible-for-the-content h3, .Project-Information h3, .Liability-for-content h3, .Liability-for-external-links h3,
+    .copyright h3 {
+        margin-top: 32px;
+        margin-bottom: 10px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .Website-operator h3 {
+        margin-top: 40px;
+    }
+
+    .Website-operator p, .Contact-imprint p, .Responsible-for-the-content p, .Project-Information p, .Liability-for-content p, .Liability-for-external-links p,
+    .copyright p {
+        font-size: 16px;
+        line-height: 1.4;
+        text-align: center;
+    }
+}

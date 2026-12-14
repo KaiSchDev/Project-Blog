@@ -138,3 +138,64 @@
     margin-bottom: 16px;
     text-align: center;
 }
+
+
+
+/* responsive*/ 
+
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    .cookie-headline, .what-are-cookies, .what-we-use, .Cookie-Purpose, .Retention-period, .Managing-cookies, .Changes-Cookie-Policy, .Contact-cookies,
+    .finish-cookies {
+        padding: 0 40px;
+    }
+
+    .cookie-headline {
+        font-size: 36px;
+    }
+}
+
+
+
+
+@media screen and (max-width: 767px) {
+    .cookie-headline, .what-are-cookies, .what-we-use, .Cookie-Purpose, .Retention-period, .Managing-cookies, .Changes-Cookie-Policy, .Contact-cookies,
+    .finish-cookies {
+        padding: 0 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .cookie-headline {
+        font-size: 28px;
+    }
+
+    .what-are-cookies h2, .what-we-use h2, .Cookie-Purpose h2, .Retention-period h2, .Managing-cookies h2, .Changes-Cookie-Policy h2,
+    .Contact-cookies h2 {
+        font-size: 20px;
+        margin-top: 32px;
+    }
+
+    .what-are-cookies p, .what-we-use p, .Cookie-Purpose p, .Retention-period p, .Managing-cookies p, .Changes-Cookie-Policy p, .Contact-cookies p,
+    .finish-cookies p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .finish-cookies p {
+        margin-top: 32px;
+        margin-bottom: 16px;
+    }
+
+    .first-ul, .second-ul {
+        font-size: 16px;
+        line-height: 1.4;
+        margin-top: 10px;
+        padding-left: 20px;
+        max-width: 100%;
+    }
+
+    .first-ul li + li,
+    .second-ul li + li {
+        margin-top: 6px;
+    }
+}
