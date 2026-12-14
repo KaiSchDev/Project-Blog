@@ -164,3 +164,64 @@
     font-size: 22px;
 }
 
+
+
+
+/* responsive */
+
+
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+    .Privacy-Policy, .Introduction, .Data-Collection, .Cookies, .Third-Party-Services, .Data-Security, .User-Rights,
+    .Contact-Information {
+        padding: 0 40px;
+    }
+
+    .Privacy-Policy h1 {
+        font-size: 48px;
+    }
+
+    .Privacy-Policy p {
+        font-size: 20px;
+    }
+
+    .Introduction h2, .Data-Collection h2, .Cookies h2, .Third-Party-Services h2, .Data-Security h2, .User-Rights h2,
+    .Contact-Information h2 {
+        font-size: 24px;
+    }
+
+    .Introduction p, .Data-Collection p, .Cookies p, .Third-Party-Services p, .Data-Security p, .User-Rights p,
+    .Contact-Information p {
+        font-size: 20px;
+    }
+}
+
+
+
+
+@media screen and (max-width: 767px) {
+    .Privacy-Policy, .Introduction, .Data-Collection, .Cookies, .Third-Party-Services, .Data-Security, .User-Rights,
+    .Contact-Information {
+        padding: 0 16px;
+        overflow-wrap: anywhere;
+    }
+
+    .Privacy-Policy h1 {
+        font-size: 32px;
+    }
+
+    .Privacy-Policy p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .Introduction h2, .Data-Collection h2, .Cookies h2, .Third-Party-Services h2, .Data-Security h2, .User-Rights h2,
+    .Contact-Information h2 {
+        font-size: 20px;
+    }
+
+    .Introduction p, .Data-Collection p, .Cookies p, .Third-Party-Services p, .Data-Security p, .User-Rights p,
+    .Contact-Information p {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+}

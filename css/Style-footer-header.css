@@ -68,3 +68,57 @@ footer {
   width: 24px;
   height: 24px;
 }
+
+
+
+/*Responsive */ 
+
+
+@media screen and (max-width: 767px) {
+
+    header {
+        padding: 12px 16px;
+    }
+
+
+    nav {
+        justify-content: center;
+    }
+
+
+    nav a:not(.logo) {
+        display: none;
+}
+
+
+
+    footer {
+        padding: 24px 16px;
+        align-items: flex-end;
+        gap: 16px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+        gap: 16px;
+        font-size: 16px;
+    }
+
+
+    .footer-links a[href="imprint.html"] { order: 1; }
+    .footer-links a[href="Cookie.html"]  { order: 2; }
+    .footer-links .Travel-Blog           { order: 3; }
+
+    .social {
+        gap: 8px;
+    }
+
+
+    .social img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
