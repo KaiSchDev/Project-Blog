@@ -118,7 +118,7 @@ Für sehr schmale Geräte gibt es zusätzlich kleine Anpassungen bei max. 374px 
 - **Impressum:** Name, Adresse, E-Mail und Telefonnummer sind Platzhalter (Musterstraße, kontakt@beispiel.de). Vor einer echten Veröffentlichung ersetzen.
 - **Kontaktformular:** Es dient nur zur Darstellung. Beim Absenden erscheint das Danke-Bild, es werden keine Daten verschickt.
 - **Artikelangaben:** Autorin („Tamara Wallker“), Datum, Lesezeit und die Zähler „Read“ und „Shared“ sind feste Beispieltexte.
-- **Bildnachweise:** [Quellen und Lizenzen der Bilder und des Videos eintragen]
+- **Bildnachweise:** Figma , Video="https://www.youtube.com/embed/fA7kQn-l6T4?si=Rjdy6EWK0eZGgRH7&autoplay=1&mute=1&playsinline=1"
 
 ## Team
 
