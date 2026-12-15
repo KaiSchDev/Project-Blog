@@ -73,7 +73,7 @@
 
     .slider-discription {
         font-size: 16px;
-        padding: 40px 16px ;
+        padding: 40px 16px;
         color: rgba(84, 55, 13, 1);
     }
 
@@ -85,20 +85,22 @@
 
     .reason-list h2 {
         font-size: 20px;
-        margin: 0 ;
+        margin: 0;
         color: rgba(84, 55, 13, 1);
     }
 
     .reason-list ol {
+        width: 100%;
+        margin: 12px 0 0;
+        padding-left: 24px;
         font-size: 16px;
         color: rgba(84, 55, 13, 1);
-
     }
 
-     .experiences {
+    .experiences {
         height: auto;
         font-size: 16px;
-        padding: 8px 16px 0 ;
+        padding: 8px 16px 0;
         margin: 0;
         color: rgba(84, 55, 13, 1);
     }

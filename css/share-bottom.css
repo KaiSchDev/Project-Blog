@@ -26,22 +26,43 @@
 .share-arrow {
     position: absolute;
     top: 110px;
-    left: 20px;
+    left: 10px;
     width: 106px;
+}
+
+
+.share-actions {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+
+/* Checkbox unsichtbar, aber per Tastatur erreichbar */
+.share-toggle {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+
+.share-toggle:focus-visible+.share-button {
+    outline: 3px solid #F1C953;
+    outline-offset: 3px;
 }
 
 
 .share-button {
     display: inline-flex;
     align-items: center;
-
     gap: 12px;
     padding: 10px 28px;
     border: none;
     border-radius: 999px;
     background: #4EA487;
     color: #F1C953;
-
     font-size: 24px;
     font-family: 'Arima';
     font-style: normal;
@@ -53,6 +74,46 @@
 .share-button img {
     width: 24px;
     height: 24px;
+}
+
+
+/* vorher: Optionen versteckt */
+.share-options {
+    display: none;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* nachher: Optionen sichtbar, Icon im Button weg */
+.share-toggle:checked~.share-options {
+    display: flex;
+}
+
+.share-toggle:checked+.share-button img {
+    display: none;
+}
+
+
+.share-options-icon {
+    width: 28px;
+    height: 28px;
+}
+
+
+.share-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.share-link {
+    font-family: 'Arima';
+    font-weight: 500;
+    font-size: 18px;
+    color: #4EA487;
+    text-decoration: underline;
 }
 
 
@@ -90,6 +151,12 @@
     }
 
 
+    .share-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+
     .share-button {
         gap: 8px;
         padding: 8px 24px;
@@ -98,6 +165,17 @@
 
 
     .share-button img {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    .share-link {
+        font-size: 16px;
+    }
+
+
+    .share-options-icon {
         width: 20px;
         height: 20px;
     }

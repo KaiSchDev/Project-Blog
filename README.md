@@ -1,53 +1,53 @@
 # Travel Blog
 
-Mehrseitige Travel-Blog-Webseite, gebaut nach einer Figma-Vorlage. Die Seite stellt drei Reiseziele bzw. Artikel vor (Top 5 Beaches, Rio de Janeiro, Pattaya) und enthält FAQ, Kontaktformular sowie die rechtlichen Seiten (Imprint, Cookie Policy, Privacy Policy).
+A multi-page travel blog website built from a Figma design. It presents three destinations/articles (Top 5 Beaches, Rio de Janeiro, Pattaya) and includes an FAQ, a contact form and the legal pages (Imprint, Cookie Policy, Privacy Policy).
 
-Das Projekt ist ein **Schulprojekt** (siehe Imprint) und dient ausschließlich Lern- und Informationszwecken. Es wurde im Team mit Git, GitHub und VS Code entwickelt.
+This is a **school project** (see the Imprint) and serves educational and informational purposes only. It was developed as a team using Git, GitHub and VS Code.
 
-**Technik:** reines HTML und CSS, kein JavaScript, kein Build-Schritt.
+**Tech:** plain HTML and CSS, no JavaScript, no build step.
 
-## Inhalt
+## Contents
 
-- [Seiten](#seiten)
+- [Pages](#pages)
 - [Features](#features)
-- [Projektstruktur](#projektstruktur)
-- [Projekt starten](#projekt-starten)
-- [Responsive Design](#responsive-design)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+- [Responsive design](#responsive-design)
 - [Design](#design)
-- [Hinweise](#hinweise)
+- [Notes](#notes)
 - [Team](#team)
 
-## Seiten
+## Pages
 
-| Datei | Inhalt |
+| File | Content |
 |---|---|
-| `index.html` | Startseite: Hero „Asuncion“, Highlights-Slider, FAQ, Kontaktformular |
-| `index2.html` | Artikel „The World’s Most Breathtaking Beaches“ mit Slider „TOP 5 beach destinations for 2026“ |
-| `index3.html` | Artikel „Rio de Janeiro in 3 Days“ mit eingebettetem YouTube-Video |
-| `index4.html` | Artikel „Pattaya Pulse“ mit Grafiken (Regenzeit, Strandaktivitäten, Unterkunftskosten) |
-| `Cookie.html` | Cookie Policy (verlinkt im Footer als „Cookie Preferences“) |
-| `imprint.html` | Impressum |
-| `privacy-policy.html` | Datenschutzerklärung (verlinkt im Kontaktformular) |
+| `index1.html` | Homepage: "Asuncion" hero, Highlights slider, FAQ, contact form |
+| `index2.html` | Article "The World's Most Breathtaking Beaches" with the "TOP 5 beach destinations for 2026" slider |
+| `index3.html` | Article "Rio de Janeiro in 3 Days" with an embedded YouTube video |
+| `index4.html` | Article "Pattaya Pulse" with graphs (rain periods, beach activities, accommodation expenses) |
+| `Cookie.html` | Cookie Policy (linked in the footer as "Cookie Preferences") |
+| `imprint.html` | Imprint |
+| `privacy-policy.html` | Privacy Policy (linked in the contact form) |
 
-Alle Seiten haben denselben Rahmen: `header` (Navigation) → Inhalt → `footer`. Die Artikelseiten (`index2` bis `index4`) beginnen mit der Section `.begining-site` (Titel, Intro, Infozeile mit Datum/Lesezeit, Autorenkarte) und enden mit „Share with friends“.
+All pages share the same frame: `header` (navigation) → content → `footer`. The article pages (`index2` to `index4`) start with the `.begining-site` section (title, intro, info row with date/reading time, author card) and end with "Share with friends".
 
 ## Features
 
-- **Navigation:** Header mit Logo, Highlights, FAQ und Contact (Ankerlinks auf `index.html`)
-- **Highlights-Slider (Startseite):** 3 Slides, gesteuert über Radio-Buttons und `:has()`, ohne JavaScript
-- **Beach-Slider (`index2.html`):** 5 überlappende Karten mit 3D-Neigung und Hover-Zoom; auf dem Handy wird er zum Slider mit Punkten
-- **FAQ:** Akkordeon mit Checkboxen, ohne JavaScript
-- **Kontaktformular:** Pflichtfelder, Datenschutz-Checkbox, Danke-Overlay per `:target`. Das Formular sendet keine Daten.
-- **Video-Section (`.video-location`):** YouTube-iframe mit 16:9-Verhältnis
-- **Handy-Navigation:** Unten fixierte Icon-Leiste (Home, Highlights, FAQ, Contact) bis 767px Breite
-- **Lokale Schriften:** Arima, Palanquin und Palanquin Dark als `woff2` (kein Google-Fonts-Request)
-- **Favicon:** Das Logo (`Logo-site.png`) wird auch als Favicon verwendet
+- **Navigation:** header with logo, Highlights, FAQ and Contact (anchor links to `index1.html`)
+- **Highlights slider (homepage):** 3 slides, controlled by radio buttons and `:has()`, no JavaScript
+- **Beach slider (`index2.html`):** 5 overlapping cards with a 3D tilt and hover zoom; on mobile it turns into a slider with dots
+- **FAQ:** accordion built with checkboxes, no JavaScript
+- **Contact form:** required fields, privacy checkbox, thank-you overlay via `:target`. The form does not send any data.
+- **Video section (`.video-location`):** YouTube iframe with a 16:9 aspect ratio
+- **Mobile navigation:** fixed icon bar at the bottom (Home, Highlights, FAQ, Contact) up to 767px width
+- **Local fonts:** Arima, Palanquin and Palanquin Dark as `woff2` (no Google Fonts request)
+- **Favicon:** the logo (`Logo-site.png`) is also used as the favicon
 
-## Projektstruktur
+## Project structure
 
 ```
 travel-blog/
-├── index.html
+├── index1.html
 ├── index2.html
 ├── index3.html
 ├── index4.html
@@ -55,70 +55,70 @@ travel-blog/
 ├── imprint.html
 ├── privacy-policy.html
 ├── css/
-│   ├── Fonts.css                  Schriften (@font-face)
-│   ├── style.css                  Basis-Styles, Danke-Overlay
-│   ├── Style-footer-header.css    Header und Footer
-│   ├── nav-bar-responsive.css     Navigationsleiste für Handy
-│   ├── hero-animation-homepage.css  Hero der Startseite
-│   ├── slider-homepage.css        Highlights-Slider
-│   ├── FAQ.css                    FAQ-Akkordeon
-│   ├── Conact.css                 Kontaktformular
-│   ├── starter-page-card.css      Seitenanfang und Autorenkarte (Artikel)
-│   ├── page-beaches.css           Texte und Listen (index2)
-│   ├── slider-beaches.css         Beach-Slider (index2)
-│   ├── rio-text.css               Texte (index3)
-│   ├── video.css                  YouTube-Video (index3)
-│   ├── graph.css                  Grafiken und Texte (index4)
-│   ├── protips.css                Pro-Tipps-Box
-│   ├── share-bottom.css           „Share with friends“
+│   ├── Fonts.css                  Fonts (@font-face)
+│   ├── style.css                  Base styles, thank-you overlay
+│   ├── Style-footer-header.css    Header and footer
+│   ├── nav-bar-responsive.css     Mobile navigation bar
+│   ├── hero-animation-homepage.css  Homepage hero
+│   ├── slider-homepage.css        Highlights slider
+│   ├── FAQ.css                    FAQ accordion
+│   ├── Conact.css                 Contact form
+│   ├── starter-page-card.css      Article start section and author card
+│   ├── page-beaches.css           Texts and lists (index2)
+│   ├── slider-beaches.css         Beach slider (index2)
+│   ├── rio-text.css               Texts (index3)
+│   ├── video.css                  YouTube video (index3)
+│   ├── graph.css                  Graphs and texts (index4)
+│   ├── protips.css                Pro tips box
+│   ├── share-bottom.css           "Share with friends"
 │   ├── cookie.css                 Cookie Policy
-│   ├── imprint.css                Impressum
-│   └── Privacy Policy.css         Datenschutzerklärung
+│   ├── imprint.css                Imprint
+│   └── Privacy Policy.css         Privacy Policy
 ├── assets/
-│   ├── img/                       Fotos, Grafiken, Logo
-│   ├── icons/                     Icons (Navigation, Social, Infozeile)
-│   └── fonts/                     woff2-Schriftdateien
+│   ├── img/                       Photos, graphs, logo
+│   ├── icons/                     Icons (navigation, social, info row)
+│   └── fonts/                     woff2 font files
 └── README.md
 ```
 
-## Projekt starten
+## Getting started
 
-1. Repository klonen:
+1. Clone the repository:
    ```bash
    git clone [REPOSITORY-URL]
    ```
-2. Ordner in VS Code öffnen.
-3. `index.html` im Browser öffnen (oder mit der VS-Code-Extension „Live Server“ starten).
+2. Open the folder in VS Code.
+3. Open `index1.html` in your browser (or start it with the VS Code extension "Live Server").
 
-Es ist keine Installation nötig.
+No installation is required.
 
-## Responsive Design
+## Responsive design
 
-Jede CSS-Datei enthält am Ende ihre eigenen Media Queries mit zwei Breakpoints:
+Each CSS file contains its own media queries at the end, using two breakpoints:
 
 ```css
-/* Tablet / kleinere Desktops */
+/* Tablet / smaller desktops */
 @media screen and (min-width: 768px) and (max-width: 1440px) { }
 
-/* Handy */
+/* Mobile */
 @media screen and (max-width: 767px) { }
 ```
 
-Für sehr schmale Geräte gibt es zusätzlich kleine Anpassungen bei max. 374px bzw. 375px (Highlights-Slider und FAQ). Die mobile Figma-Vorlage ist für eine Mindestbreite von 320px ausgelegt. Der Inhalt ist auf maximal 1440px begrenzt, die grünen Balken (Header und Footer) laufen über die volle Breite.
+For very narrow devices there are a few additional adjustments at max. 374px and 375px (Highlights slider and FAQ). The mobile Figma design is made for a minimum width of 320px. Content is limited to a maximum width of 1440px, while the green bars (header and footer) span the full width.
 
 ## Design
 
-- **Farben:** Grün `#4EA487`, Gelb `#F1C953`, Braun `#54370D`
-- **Schriften:** Arima (Überschriften), Palanquin (Fließtext)
-- **Vorlage:** Figma
+- **Colors:** green `#4EA487`, yellow `#F1C953`, brown `#54370D`
+- **Fonts:** Arima (headings), Palanquin (body text)
+- **Design file:** Figma
 
-## Hinweise
+## Notes
 
-- **Video:** Das Rio-Video ist per YouTube-iframe eingebunden, nicht lokal, damit die Seite schneller lädt. Es stammt von einem fremden Kanal. Die Datenschutzerklärung erwähnt eingebettete Inhalte wie YouTube.
-- **Impressum:** Name, Adresse, E-Mail und Telefonnummer sind Platzhalter (Musterstraße, kontakt@beispiel.de). Vor einer echten Veröffentlichung ersetzen.
-- **Kontaktformular:** Es dient nur zur Darstellung. Beim Absenden erscheint das Danke-Bild, es werden keine Daten verschickt.
-- **Artikelangaben:** Autorin („Tamara Wallker“), Datum, Lesezeit und die Zähler „Read“ und „Shared“ sind feste Beispieltexte.
-- **Bildnachweise:** Figma , Video="https://www.youtube.com/embed/fA7kQn-l6T4?si=Rjdy6EWK0eZGgRH7&autoplay=1&mute=1&playsinline=1"
+- **Video:** The Rio video is embedded via a YouTube iframe instead of a local file so that the page loads faster. It comes from a third-party channel. The Privacy Policy mentions embedded content such as YouTube.
+- **Imprint:** Name, address, email and phone number are placeholders (Musterstraße, kontakt@beispiel.de). Replace them before a real publication.
+- **Contact form:** It is for display only. Submitting it shows the thank-you image, no data is sent.
+- **Article details:** The author ("Tamara Wallker"), date, reading time and the "Read" and "Shared" counters are fixed sample texts.
+- **Image credits:** [Add sources and licenses for the images and the video]
 
 ## Team
 
