@@ -21,7 +21,7 @@ Das Projekt ist ein **Schulprojekt** (siehe Imprint) und dient ausschließlich L
 
 | Datei | Inhalt |
 |---|---|
-| `index1.html` | Startseite: Hero „Asuncion“, Highlights-Slider, FAQ, Kontaktformular |
+| `index.html` | Startseite: Hero „Asuncion“, Highlights-Slider, FAQ, Kontaktformular |
 | `index2.html` | Artikel „The World’s Most Breathtaking Beaches“ mit Slider „TOP 5 beach destinations for 2026“ |
 | `index3.html` | Artikel „Rio de Janeiro in 3 Days“ mit eingebettetem YouTube-Video |
 | `index4.html` | Artikel „Pattaya Pulse“ mit Grafiken (Regenzeit, Strandaktivitäten, Unterkunftskosten) |
@@ -33,7 +33,7 @@ Alle Seiten haben denselben Rahmen: `header` (Navigation) → Inhalt → `footer
 
 ## Features
 
-- **Navigation:** Header mit Logo, Highlights, FAQ und Contact (Ankerlinks auf `index1.html`)
+- **Navigation:** Header mit Logo, Highlights, FAQ und Contact (Ankerlinks auf `index.html`)
 - **Highlights-Slider (Startseite):** 3 Slides, gesteuert über Radio-Buttons und `:has()`, ohne JavaScript
 - **Beach-Slider (`index2.html`):** 5 überlappende Karten mit 3D-Neigung und Hover-Zoom; auf dem Handy wird er zum Slider mit Punkten
 - **FAQ:** Akkordeon mit Checkboxen, ohne JavaScript
@@ -47,7 +47,7 @@ Alle Seiten haben denselben Rahmen: `header` (Navigation) → Inhalt → `footer
 
 ```
 travel-blog/
-├── index1.html
+├── index.html
 ├── index2.html
 ├── index3.html
 ├── index4.html
@@ -88,7 +88,7 @@ travel-blog/
    git clone [REPOSITORY-URL]
    ```
 2. Ordner in VS Code öffnen.
-3. `index1.html` im Browser öffnen (oder mit der VS-Code-Extension „Live Server“ starten).
+3. `index.html` im Browser öffnen (oder mit der VS-Code-Extension „Live Server“ starten).
 
 Es ist keine Installation nötig.
 
