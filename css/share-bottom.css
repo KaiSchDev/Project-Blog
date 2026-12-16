@@ -39,7 +39,6 @@
 }
 
 
-/* Checkbox unsichtbar, aber per Tastatur erreichbar */
 .share-toggle {
     position: absolute;
     opacity: 0;
@@ -74,24 +73,32 @@
 .share-button img {
     width: 24px;
     height: 24px;
+    transition: width 0.4s ease, opacity 0.4s ease, margin 0.4s ease;
 }
 
-
-/* vorher: Optionen versteckt */
 .share-options {
-    display: none;
+    display: flex;
     align-items: center;
     gap: 12px;
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    pointer-events: none;
+    transition: max-width 0.6s ease, opacity 0.6s ease;
 }
 
 
-/* nachher: Optionen sichtbar, Icon im Button weg */
-.share-toggle:checked~.share-options {
-    display: flex;
+.share-toggle:checked ~ .share-options {
+    max-width: 250px;
+    opacity: 1;
+    pointer-events: auto;
 }
 
-.share-toggle:checked+.share-button img {
-    display: none;
+.share-toggle:checked + .share-button img {
+    width: 0;
+    opacity: 0;
+    margin-left: -12px;
 }
 
 

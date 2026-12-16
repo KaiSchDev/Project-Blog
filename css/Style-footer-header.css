@@ -2,12 +2,16 @@
 header {
   background: #4fa58a;
   padding: 12px max(40px, calc((100% - 1440px) / 2));
+  height: 126px;
+  display: flex;
+  align-items: center;
 }
 
 nav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 102px;
+
   flex-wrap: wrap;
 }
 
@@ -32,7 +36,7 @@ nav a:not(.logo)::after {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: -px;
+  bottom: -4px;
   height: 10px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M2 7 Q50 12 98 3' fill='none' stroke='%23F1C953' stroke-width='4' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
   opacity: 0;
@@ -51,11 +55,13 @@ nav a:not(.logo):focus-visible::after {
   display: block;
   width: 72px;
   height: 72px;
+  margin-right: 80px;
 }
 
 
 
 /* Footer */
+
 footer {
   background: #4fa58a;
   color: white;
@@ -65,12 +71,12 @@ footer {
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
+  height: 152px;
 }
 
 .footer-links {
   display: flex;
   align-items: center;
-  /* alle Links auf einer Linie */
   gap: 48px;
   flex-wrap: wrap;
 }
@@ -83,6 +89,7 @@ footer {
   font-family: 'Palanquin';
   font-style: normal;
   font-weight: 400;
+  font-size: 16px;
 }
 
 .social {
@@ -123,7 +130,8 @@ footer {
     padding: 24px 16px;
     align-items: flex-end;
     gap: 16px;
-    margin-bottom: 88px;
+    margin-bottom: 75px;
+    height: 134px;
   }
 
   .footer-links {
