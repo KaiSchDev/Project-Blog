@@ -6,7 +6,6 @@
 .experiences-Rio {
     max-width: 1200px;
     margin: 0 auto 24px;
-    padding: 0 20px;
     font-family: "Palanquin", sans-serif;
     font-size: 24px;
     font-weight: 400;
@@ -14,8 +13,13 @@
     color: #3D3D3D;
 }
 
-.why-visit { margin-top: 90px; }
-.experiences-Rio { margin-bottom: 60px; }
+.why-visit {
+    margin-top: 90px;
+}
+
+.experiences-Rio {
+    margin-bottom: 60px;
+}
 
 .why-visit p,
 .experiences-Rio p,
@@ -27,14 +31,18 @@
     font: inherit;
 }
 
-.reasons-why-visit h2 { margin-bottom: 24px; }
+.reasons-why-visit h2 {
+    margin-bottom: 24px;
+}
 
 .reasons-why-visit ul {
     list-style: none;
     padding-left: 24px;
 }
 
-.reasons-why-visit li { position: relative; }
+.reasons-why-visit li {
+    position: relative;
+}
 
 .reasons-why-visit li::before {
     content: "•";
@@ -64,8 +72,13 @@
 
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
-    .discription { padding: 32px 40px; }
-    .discription p { font-size: 20px; }
+    .discription {
+        padding: 32px 40px;
+    }
+
+    .discription p {
+        font-size: 20px;
+    }
 
     .why-visit,
     .reasons-why-visit,
@@ -74,8 +87,14 @@
         font-size: 20px;
     }
 
-    .why-visit { margin-top: 60px; }
-    .experiences-Rio { margin-bottom: 40px; }
+    .why-visit {
+        max-width: 100%;
+        margin-top: 60px;
+    }
+
+    .experiences-Rio {
+        margin-bottom: 40px;
+    }
 
 }
 
@@ -84,7 +103,9 @@
 
 
 @media screen and (max-width: 767px) {
-    .discription { padding: 24px 16px; }
+    .discription {
+        padding: 24px 16px;
+    }
 
     .discription p {
         font-size: 16px;
@@ -101,11 +122,25 @@
         color: rgba(84, 55, 13, 1);
     }
 
-    .why-visit { margin-top: 32px; }
-    .experiences-Rio { margin-bottom: 32px; }
+    .why-visit {
+        margin-top: 32px;
+    }
 
-    .reasons-why-visit h2 { margin-bottom: 12px; }
-    .reasons-why-visit ul { padding-left: 20px; }
-    .reasons-why-visit li::before { left: -20px; }  /* passt zu padding-left */
+    .experiences-Rio {
+        margin-bottom: 32px;
+    }
+
+    .reasons-why-visit h2 {
+        margin-bottom: 12px;
+    }
+
+    .reasons-why-visit ul {
+        padding-left: 20px;
+    }
+
+    .reasons-why-visit li::before {
+        left: -20px;
+    }
+
+    /* passt zu padding-left */
 }
-
