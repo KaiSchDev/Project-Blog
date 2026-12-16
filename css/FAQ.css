@@ -57,7 +57,7 @@
     font-size: 24px;
     font-weight: 700;
 
-    font-family: 'Arima';
+    font-family: 'Palanquin';
     font-style: normal;
     font-weight: 700;
 
@@ -84,15 +84,17 @@
 
 /* Antwort */
 .faq_site1 li p {
-    font-size: 16px;
-
+    font-size: 24px;
+    background-color: white;
     font-family: 'Palanquin';
     font-style: normal;
     font-weight: 400;
 
     color: rgba(84, 55, 13, 1);
     margin: 0;
-    padding: 0 8px;
+    padding: 0px 8px;
+    margin: 12px;
+    border-radius: 10px;
     max-height: 0;
     opacity: 0;
     overflow: hidden;
@@ -140,7 +142,7 @@
     }
 
     .faq_site1 li p {
-        font-size: 14px;
+        font-size: 16px;
     }
 }
 
