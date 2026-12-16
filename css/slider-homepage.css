@@ -230,10 +230,11 @@
     }
 
     .text {
-        width: 307px;
+        max-width: 307px;
+        width: auto;
         height: auto;
 
-       
+
 
     }
 
@@ -247,4 +248,3 @@
 
 
 }
-
