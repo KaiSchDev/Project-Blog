@@ -141,13 +141,6 @@
     transform: translateX(-200%);
 }
 
-.element_two {
-    background-color: brown;
-}
-
-.element_three {
-    background-color: goldenrod;
-}
 
 
 
@@ -166,7 +159,8 @@
     }
 
     .slider {
-        width: 770px;
+        width: 100%;
+
 
     }
 
@@ -174,20 +168,26 @@
         object-fit: cover;
         object-position: center;
         display: block;
+        padding-left: 20px;
+        padding-right: 20px;
+
     }
 
     .radiobuttons {
-        top: 476px;
-        left: 315px;
+        position: absolute;
+        left: 50%;
+        bottom: 30px;
+        transform: translateX(-50%);
+
+        display: flex;
+        gap: 22px;
+        z-index: 1;
     }
 
     .text {
         width: 307px;
         height: auto;
         position: absolute;
-        top: 94px;
-        left: 14px;
-
     }
 
     .text h2 {
@@ -212,26 +212,28 @@
     }
 
     .slider {
-        width: 335px;
+        width: 100%;
     }
 
     .slide img {
         object-fit: cover;
         object-position: -330px;
         display: block;
+        padding-left: 20px;
+        padding-right: 20px;
     }
 
     .radiobuttons {
-        top: 476px;
-        left: 100px;
+        left: 50%;
+        bottom: 30px;
+        transform: translateX(-50%);
     }
 
     .text {
         width: 307px;
         height: auto;
 
-        top: 93px;
-        left: 14px;
+       
 
     }
 
@@ -246,14 +248,3 @@
 
 }
 
-@media screen and (max-width: 374px) {
-
-    .slider {
-        width: 300px;
-    }
-
-    .radiobuttons {
-        top: 476px;
-        left: 80px;
-    }
-}
