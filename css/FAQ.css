@@ -126,6 +126,10 @@
         padding-right: 20px;
     }
 
+    .faq_site1 li h3 {
+        padding-right: 50px;
+    }
+
 }
 
 @media screen and (max-width: 767px) {
@@ -137,19 +141,11 @@
         padding-right: 16px;
     }
     .faq_site1 li h3 {
-        max-width: 283px;
         font-size: 16px;
+        padding-right: 50px;
     }
 
     .faq_site1 li p {
         font-size: 16px;
     }
-}
-
-@media screen and (max-width: 375px) {
-
-    .faq_site1 li h3 {
-        max-width: 230px;
-    }
-
 }
