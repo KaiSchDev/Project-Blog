@@ -61,7 +61,7 @@
     left: 444px;
     width: 160px;
     height: 160px;
-    z-index: 5;
+
 }
 
 .hero-vector img {
@@ -87,6 +87,36 @@
     display: block;
 }
 
+.badge-paraguay {
+    z-index: 5;
+}
+
+.text-badge-paraguay {
+    z-index: 10;
+    transform-origin: 50.82% 47.53%;
+    animation: rotateText 20s ease-in-out infinite;
+}
+
+@keyframes rotateText {
+    0%, 15%  { transform: rotate(0deg); }
+    25%, 40% { transform: rotate(90deg); }
+    50%, 65% { transform: rotate(180deg); }
+    75%, 90% { transform: rotate(270deg); }
+    100%     { transform: rotate(360deg); }
+}
+
+
+.mini-flag-paraguay {
+    position: absolute;
+    top: 56px;
+    left: 62px;
+
+    width: 60px;
+    height: 60px;
+}
+
+
+
 /* Responsive */
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
@@ -101,8 +131,14 @@
 
 @media screen and (max-width: 767px) {
 
-    .hero{
+    .hero {
         margin-bottom: 80px;
+    }
+
+    .hero-image img {
+        object-fit: cover;
+        object-position: left;
+        display: block;
     }
 
     .hero-text {
@@ -120,6 +156,7 @@
     }
 
     .hero-badge img {
+        position: absolute;
         top: 121px;
         left: 71px;
     }
