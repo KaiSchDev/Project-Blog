@@ -129,6 +129,21 @@
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
 
+    .discription {
+        width: 100%;
+        padding: 40px;
+    }
+
+    .rain-periods-section {
+        gap: 24px;
+        padding: 40px;
+    }
+
+    .graph-section {
+        
+        padding: 40px;
+    }
+
     .two-graphs {
         flex-direction: column;
     }
