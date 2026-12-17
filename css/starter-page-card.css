@@ -135,13 +135,12 @@
 }
 
 
-/* responsive */ 
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
     .begining-site {
-        padding: 48px 40px 0;        /* weniger Rand links/rechts */
-        grid-template-columns: 1fr 220px;  /* Karte schmaler */
-        column-gap: 32px;            /* weniger Abstand zur Karte */
+        padding: 48px 40px 0;
+        grid-template-columns: 1fr 220px; 
+        column-gap: 32px;
     }
 
     .begining-site h2 {
@@ -157,7 +156,7 @@
     }
 
     .info-icons {
-        gap: 20px;                   /* Icons dürfen umbrechen */
+        gap: 20px;
     }
 
     .card img {
@@ -178,8 +177,8 @@
 @media screen and (max-width: 767px) {
     .begining-site {
         padding: 24px 16px 0;
-        grid-template-columns: 1fr;  /* nur 1 Spalte */
-        grid-template-rows: none;    /* Zeilen-Definition vom Desktop aufheben */
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
         column-gap: 0;
     }
 
@@ -197,14 +196,14 @@
     }
 
     .info-icons {
-        gap: 12px 20px;              /* 12px zwischen Zeilen, 20px zwischen Icons */
+        gap: 12px 20px;
         margin-top: 20px;
         font-size: 16px;
     }
 
     .card {
-        grid-column: 1;              /* zurück in die einzige Spalte */
-        grid-row: auto;              /* nicht mehr über 4 Zeilen gestreckt */
+        grid-column: 1;
+        grid-row: auto;
         margin-top: 24px;
     }
 

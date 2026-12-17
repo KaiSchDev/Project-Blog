@@ -40,7 +40,6 @@
     overflow: hidden;
 }
 
-/* Unsichtbarer Klickbereich */
 .faq_site1 li input {
     position: absolute;
     inset: 0;
@@ -52,7 +51,6 @@
     z-index: 3;
 }
 
-/* Frage */
 .faq_site1 li h3 {
     font-size: 24px;
     font-weight: 700;
@@ -68,7 +66,6 @@
     cursor: pointer;
 }
 
-/* Pfeil rechts */
 .faq_site1 li i {
     position: absolute;
     right: 30px;
@@ -82,7 +79,6 @@
     pointer-events: none;
 }
 
-/* Antwort */
 .faq_site1 li p {
     font-size: 24px;
     background-color: white;
@@ -103,20 +99,17 @@
         padding 0.3s ease;
 }
 
-/* Geöffnetes Element */
 .faq_site1 li input:checked~p {
     max-height: 300px;
     opacity: 1;
     padding: 5px 8px 12px;
 }
 
-/* Pfeil nach oben drehen */
 .faq_site1 li input:checked~i {
     transform: rotate(225deg);
 }
 
 
-/* Responsive */
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
     .faq_site1 {

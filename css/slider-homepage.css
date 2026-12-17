@@ -1,4 +1,3 @@
-/* slider highlights */
 
 .highlights_site1 {
     width: 100%;
@@ -128,7 +127,6 @@
 
 
 
-/* Steuerung der Slides mit Radio Buttons */
 .slider:has(#slide1:checked) .slides {
     transform: translateX(0);
 }
@@ -145,7 +143,6 @@
 
 
 
-/* Responsive */
 
 @media screen and (min-width: 768px) and (max-width: 1440px) {
 
