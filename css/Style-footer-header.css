@@ -1,4 +1,13 @@
 /* Header */
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+
 header {
   background: #4fa58a;
   padding: 12px max(40px, calc((100% - 1440px) / 2));
@@ -84,6 +93,7 @@ footer {
   flex-wrap: wrap;
   gap: 20px;
   height: 152px;
+  margin-top: auto;
 
 }
 
