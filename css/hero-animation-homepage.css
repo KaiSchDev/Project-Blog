@@ -137,7 +137,7 @@
 
     .hero-image img {
         object-fit: cover;
-        object-position: left;
+        
         display: block;
     }
 
